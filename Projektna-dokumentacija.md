@@ -1,4 +1,3 @@
-Projektna dokumentacija
 # 3. Plan projekta
 
 ## 3.1. Metodološki pristup
